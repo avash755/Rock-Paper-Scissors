@@ -1,0 +1,109 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    text-align: center;
+    font-family: 'Comic Sans MS','Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+}
+
+/* 
+3C3744
+090C9B
+3066BE
+B4C5E4
+FBFFF1
+*/
+
+body{
+    background-color: #FBFFF1;
+}
+
+/*                                                 HEADER                     */
+
+header{
+    background-color: #3C3744;
+    font-size: 5vh;
+    color: white;
+    height: 10vh;
+    line-height: 5rem;
+}
+
+/*                                                 Main Section                     */
+
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5rem;
+}
+
+.choice {
+    height: 165px;
+    width: 165px;
+}
+
+.choice:hover{
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/*                                                 Score Board                    */
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 5rem;
+}
+
+#user-score, #comp-score{
+    font-size: 4rem;
+}
+
+/*                                                  Message Container                    */
+
+.msg-container{
+    margin-top: 5rem;
+}
+
+#msg{
+    background-color: #000000;
+    color: white;
+    font-size: 2rem;
+    display: inline;  
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+
+/*                                                  Reset                    */
+
+.reset{
+    padding: 1rem;
+    color: #F2E9E4 ;
+    font-size: 1rem;
+    border-radius: 1rem;
+    border: none;
+    margin-top: 2vh;
+    background-color: cont;
+}
+
+#reset-button{
+     background-color: #3C3744;
+    padding: 1rem;
+    color: #F2E9E4 ;
+    font-size: 1rem;
+    border-radius: 1rem;
+    border: none;
+    width: 10rem;
+    cursor: pointer;
+}
